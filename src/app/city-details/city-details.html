@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="card row mb-3 pb-3">
+      <img src={{city?.cityImages}} class="card-img-top" alt={{city?.cityImages}}>
+      <div class="card-body">
+        <h5 class="card-title">{{city?.cityTitle}}</h5>
+        <p class="card-text">{{city?.cityDescription}}</p>
+        <p class="card-text"><small class="text-body-secondary">Last updated 3 mins ago</small></p>
+      </div>
+      <div class="center" style="display: flex; justify-content: center; align-items: center;">
+        <button [routerLink]="['/booking']">Back</button>
+        <button [routerLink]="['/edit',city?.cityID]">Edit</button>
+        <button (click)="deleteCity(city?.cityID)">Delete</button>
+      </div>
+    </div>
+</div>

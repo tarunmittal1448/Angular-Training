@@ -1,0 +1,23 @@
+h1{
+    text-align: center;
+    margin: 20px 0px 20px 0px;
+}
+
+.card{
+    width: 400px;
+    height: auto;
+    margin: auto;
+    background-color: rgb(216, 216, 235);
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+}
+ 
+.carousel-inner img{
+    height: 580px;
+    width: 1400px;
+    max-width: 100%;
+    max-height: 10%;
+}

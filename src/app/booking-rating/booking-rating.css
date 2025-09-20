@@ -1,0 +1,14 @@
+.crop{
+    white-space: nowrap;
+    overflow: hidden;
+    margin-left: 120px;
+}
+
+div{
+    cursor: pointer;
+    text-align: center;
+}
+
+fa-icon{
+    color: red;
+}

@@ -1,0 +1,70 @@
+<app-navbar></app-navbar>
+ 
+<div class="about-us-container">
+  <header class="about-header">
+    <h1>{{ pageTitle }}</h1>
+    <p>Your journey begins with us.</p>
+  </header>
+ 
+  <main class="about-content">
+    <section class="intro-section">
+      <h2>Our Passion for Travel</h2>
+      <p>
+        At {{ companyName }}, we believe travel is more than just visiting new places; it's about creating unforgettable memories, embracing new cultures, and embarking on transformative journeys. We are passionate about helping you explore the world, one extraordinary adventure at a time.
+      </p>
+    </section>
+ 
+    <section class="story-section">
+      <h2>Our Story</h2>
+      <p>
+        Founded in {{ foundingYear }} by a group of avid travelers, {{ companyName }} was born out of a shared love for exploration and a desire to make dream vacations a reality for everyone. We started small, meticulously planning trips for friends and family, and soon, our reputation for personalized service and unparalleled experiences grew. Today, we continue to uphold that same dedication to excellence.
+      </p>
+    </section>
+ 
+    <section class="mission-section">
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to inspire and enable incredible travel experiences. We strive to provide seamless, stress-free planning, expert advice, and unique itineraries that cater to your individual desires, ensuring every trip is perfectly tailored and truly memorable. We aim to be your trusted partner in discovering the beauty and wonder of our planet.
+      </p>
+    </section>
+ 
+    <section class="why-us-section">
+      <h2>Why Choose {{ companyName }}?</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <h3>Expert Knowledge</h3>
+          <p>Our team comprises seasoned travel specialists with extensive knowledge of destinations worldwide, from bustling cities to serene natural wonders.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Personalized Service</h3>
+          <p>We take the time to understand your preferences, interests, and budget to craft bespoke itineraries that reflect your unique travel style.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Unforgettable Experiences</h3>
+          <p>From hidden gems to iconic landmarks, we curate experiences that go beyond the ordinary, creating moments you'll cherish forever.</p>
+        </div>
+        <div class="feature-item">
+          <h3>24/7 Support</h3>
+          <p>Travel with peace of mind knowing we're here to assist you every step of the way, offering support before, during, and after your trip.</p>
+        </div>
+        <div class="feature-item">
+          <h3>Value for Money</h3>
+          <p>We leverage our industry connections to offer competitive prices without compromising on quality, ensuring you get the best value for your adventure.</p>
+        </div>
+      </div>
+    </section>
+ 
+    <section class="cta-section">
+      <h2>Ready to Explore?</h2>
+      <p>
+        Let us help you plan your next unforgettable adventure. Contact us today to start planning your dream getaway!
+      </p>
+      <button class="cta-button" [routerLink]="['/booking']" routerLinkActive="active">Plan Your Trip Now</button>
+    </section>
+  </main>
+ 
+  <footer class="about-footer">
+    <p>&copy; {{ foundingYear }} {{ companyName }}. All rights reserved.</p>
+  </footer>
+</div>
+ 

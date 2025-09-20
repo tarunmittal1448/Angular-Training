@@ -1,0 +1,82 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Travel Life</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarTogglerDemo02"
+      aria-controls="navbarTogglerDemo02"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/booking']">My Booking</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/about']">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" [routerLink]="['/contact']">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<form class="d-flex" role="search">
+  <input
+    class="form-control"
+    type="text"
+    placeholder="Search"
+    [(ngModel)]="searchTerm"
+    [ngModelOptions]="{ standalone: true }"
+  />
+</form>
+<div class="center" style="display: flex; justify-content: center; align-items: center;">
+  <button [routerLink]="['/add']">
+  Add City
+</button>
+</div>
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th scope="col">Title</th>
+      <th scope="col">Description</th>
+      <th scope="col">Rating Star</th>
+      <th scope="col">Images</th>
+      <th scope="col">Price</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let city of searchedcitys">
+      <td>
+        <a [routerLink]="['/city', city.cityID]">{{ city.cityTitle }}</a>
+      </td>
+      <td style="width: 30%">
+        <button (click)="toggleDescription(city)">
+          {{ city.showDescription ? 'Hide Description' : 'Show Description' }}
+        </button>
+
+        <div *ngIf="city.showDescription" class="description-box">
+          <p>{{ city.cityDescription }}</p>
+        </div>
+      </td>
+      <td>
+        <app-booking-rating
+          [rating]="city.cityRating"
+          (ratingClicked)="onRatingClicked($event)"
+        ></app-booking-rating>
+      </td>
+      <td><img src="{{ city.cityImages }}" alt="images" /></td>
+      <td>{{ city.cityPrice | currency : '₹' }}</td>
+    </tr>
+  </tbody>
+</table>

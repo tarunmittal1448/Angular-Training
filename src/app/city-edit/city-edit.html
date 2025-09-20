@@ -1,0 +1,29 @@
+<div class="card shadow md-3" style="width: 60%;align-self: center;margin: 20px;">
+    <div class="card card-header" style="background-color: maroon;">
+    <span style="color: antiquewhite;">Edit the City</span>
+</div>
+    <div class="card-body">
+        <form>
+            <div class="input-group mb-3">
+                <div class="input-group-prepend">
+                    <span class="input-group-text" >City Name</span>
+                  </div>
+                        <input class="form-control" type="text" id="cityTitle" name="cityTitle" [(ngModel)]="city.cityTitle">
+                </div>
+                
+            <div class="input-group mb-3">
+            <div class="input-group-prepend">
+                <span class="input-group-text" >City Rating</span>
+              </div>
+                    <input class="form-control" type="text" id="cityRating" name="cityRating" [(ngModel)]="city.cityRating">
+            </div>                                                          
+            
+            <br>
+            <button name="save" type="button" class="btn btn-secondary" (click)="onSave()">Save</button>
+
+        </form>
+    </div>
+
+
+
+</div>
